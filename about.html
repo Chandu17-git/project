@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About VISHWADHARAM SECURITY SERVICES (VSS) — Our mission, vision, values, and team dedicated to professional security solutions in Hyderabad." />
+  <title>About Us | VISHWADHARAM SECURITY SERVICES (VSS)</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d4af37' d='M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z'/%3E%3C/svg%3E" />
+  
+  <style>
+    .custom-footer {
+      background-color: #111111;
+      color: #b0b0b0;
+      padding: 60px 0 20px 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      border-top: 3px solid #1a1a1a;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .footer-grid-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 1fr 1.2fr;
+      gap: 40px;
+    }
+    @media (max-width: 991px) {
+      .footer-grid-layout {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 576px) {
+      .footer-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+    .footer-col h3 {
+      color: #d4af37;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      text-decoration: none;
+    }
+    .footer-logo-text {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+    .footer-logo-text .brand-name {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+    }
+    .footer-logo-text .brand-sub {
+      color: #d4af37;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .footer-col p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #a0a0a0;
+      margin-bottom: 25px;
+      text-align: left;
+    }
+    .footer-social-links {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      background-color: transparent;
+    }
+    .footer-social-icon svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+    
+    .social-insta {
+      color: #E1306C;
+      border: 1px solid #E1306C;
+    }
+    .social-insta:hover {
+      color: #ffffff !important;
+      background-color: #E1306C;
+      box-shadow: 0 0 10px rgba(225, 48, 108, 0.5);
+    }
+    .social-fb {
+      color: #1877F2;
+      border: 1px solid #1877F2;
+    }
+    .social-fb:hover {
+      color: #ffffff !important;
+      background-color: #1877F2;
+      box-shadow: 0 0 10px rgba(24, 119, 242, 0.5);
+    }
+    .social-x {
+      color: #ffffff;
+      border: 1px solid #555555;
+    }
+    .social-x:hover {
+      color: #000000 !important;
+      background-color: #ffffff;
+      border-color: #ffffff;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    }
+    .social-wa {
+      color: #25D366;
+      border: 1px solid #25D366;
+    }
+    .social-wa:hover {
+      color: #ffffff !important;
+      background-color: #25D366;
+      box-shadow: 0 0 10px rgba(37, 211, 102, 0.5);
+    }
+    .footer-links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+    }
+    .footer-links-list li {
+      margin-bottom: 12px;
+    }
+    .footer-links-list a {
+      color: #a0a0a0;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+    }
+    .footer-links-list a::before {
+      content: "›";
+      color: #d4af37;
+      font-weight: bold;
+      font-size: 18px;
+      margin-right: 8px;
+      line-height: 0;
+      display: inline-block;
+      transform: translateY(-1px);
+    }
+    .footer-links-list a:hover {
+      color: #d4af37;
+    }
+    .footer-contact-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+      text-align: left;
+    }
+    .footer-contact-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background-color: #1f1f1f;
+      border: 1px solid #2a2a2a;
+      border-radius: 6px;
+      color: #d4af37;
+      flex-shrink: 0;
+    }
+    .footer-contact-icon svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .footer-contact-info h4 {
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 4px 0;
+    }
+    .footer-contact-info p, .footer-contact-info a {
+      color: #a0a0a0;
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 0;
+      text-decoration: none;
+    }
+    .footer-contact-info a:hover {
+      color: #d4af37;
+    }
+    .footer-bottom {
+      border-top: 1px solid #222;
+      padding-top: 25px;
+      margin-top: 50px;
+      text-align: center;
+      font-size: 13px;
+      color: #777;
+    }
+
+    /* Fixed Floating Inquire Now Button on the Right Side */
+    .floating-inquire-btn {
+      position: fixed;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: #d4af37;
+      color: #0e2238;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      padding: 16px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      border-radius: 8px 0 0 8px;
+      box-shadow: -4px 0 15px rgba(0,0,0,0.15);
+      z-index: 9998;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .floating-inquire-btn:hover {
+      background-color: #0e2238;
+      color: #d4af37;
+      padding-right: 14px;
+    }
+    .floating-inquire-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      margin-bottom: 8px;
+      transform: rotate(90deg);
+    }
+
+    /* Floating WhatsApp Button - Placed significantly higher with a generous gap */
+    .floating-whatsapp-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 160px; /* Increased to 160px for a perfect distance from the bottom arrow */
+      background-color: #25D366;
+      color: #ffffff !important;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 9999;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+    .floating-whatsapp-btn:hover {
+      transform: scale(1.1);
+      background-color: #20ba5a;
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+    }
+    .floating-whatsapp-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+    @media (max-width: 768px) {
+      .floating-whatsapp-btn {
+        right: 15px;
+        bottom: 140px; /* Safe gap on mobile screens */
+        width: 46px;
+        height: 46px;
+      }
+      .floating-whatsapp-btn svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loader-logo">
+    <svg class="loader-shield" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+    <div class="loader-text"><h2>VISHWADHARAM</h2><span>SECURITY SERVICES</span></div>
+  </div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<div id="scroll-progress"></div>
+
+<header id="header">
+  <nav class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-shield" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+      <div class="logo-text">
+        <span class="brand-name">VISHWADHARAM</span>
+        <span class="brand-sub">SECURITY SERVICES (VSS)</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link" data-page="index.html">Home</a></li>
+      <li><a href="about.html" class="nav-link" data-page="about.html">About Us</a></li>
+      <li><a href="services.html" class="nav-link" data-page="services.html">Services</a></li>
+      <li><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></li>
+      <li>
+        <a href="tel:+919704961443" class="nav-link btn-call">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+      </li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav-mobile">
+    <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+    <a href="about.html" class="nav-link" data-page="about.html">About Us</a>
+    <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+    <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    <a href="tel:+919704961443" class="nav-link btn-call">
+      <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      Call: +91 97049 61443
+    </a>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; About Us</p>
+    <h1>About VISHWADHARAM<br>SECURITY SERVICES</h1>
+    <p>"Protecting What Matters Most" — Building trust through vigilance, discipline, and professional security excellence.</p>
+  </div>
+</section>
+
+<section class="about-intro section">
+  <div class="container">
+    <div class="about-intro-grid">
+      <div class="about-intro-img reveal-left">
+        <img src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=900" alt="VSS Security Professionals" loading="lazy" />
+      </div>
+      <div class="reveal-right">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">Security Beyond Presence</h2>
+        <div class="divider"></div>
+        <p style="color:#444;line-height:1.8;margin-bottom:16px;">VISHWADHARAM SECURITY SERVICES (VSS) is a professional security services company committed to delivering reliable protection solutions for businesses, residential communities, industries, institutions, and public environments.</p>
+        <p style="color:#444;line-height:1.8;margin-bottom:16px;">Built on the principles of vigilance, discipline, responsibility, and professionalism, VSS focuses on creating secure environments where organizations and communities can operate with confidence and peace of mind.</p>
+        <p style="color:#444;line-height:1.8;margin-bottom:24px;">At VSS, security is more than just guarding premises — it is about building trust, ensuring safety, and maintaining confidence through professional protection services. Our team is trained to handle diverse operational environments while maintaining professionalism and integrity at every level.</p>
+
+        <div class="approach-list">
+          <div class="approach-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 10h3l-4 4-4-4h3V8h2v4z"/></svg>
+            <span>Preventive security measures and proactive monitoring</span>
+          </div>
+          <div class="approach-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 11.5l-2.65 1.95.8-3.15-2.5-1.9 3.15-.15L12 6.5l1.2 2.75 3.15.15-2.5 1.9.8 3.15L12 12.5z"/></svg>
+            <span>Professional conduct and disciplined operations</span>
+          </div>
+          <div class="approach-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            <span>Client-focused service delivery and rapid response</span>
+          </div>
+          <div class="approach-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+            <span>Continuous vigilance and safe, secure environments</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mvv-section section">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;">
+      <span class="section-label">Our Foundation</span>
+      <h2 class="section-title light">Mission, Vision &amp; Approach</h2>
+      <div class="divider" style="margin:16px auto;"></div>
+    </div>
+    <div class="mvv-grid">
+      <div class="mvv-card reveal delay-1">
+        <div class="mvv-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <h3>Our Mission</h3>
+        <h2>Committed to Safety &amp; Protection</h2>
+        <p>To provide reliable and professional security solutions that safeguard people, properties, businesses, and public environments through vigilance, responsibility, and operational excellence.</p>
+      </div>
+      <div class="mvv-card reveal delay-2">
+        <div class="mvv-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+        </div>
+        <h3>Our Vision</h3>
+        <h2>Building Safer Environments with Trust</h2>
+        <p>To become a trusted security services provider recognized for professionalism, integrity, disciplined operations, and dependable protection solutions across Hyderabad and beyond.</p>
+      </div>
+      <div class="mvv-card reveal delay-3">
+        <div class="mvv-icon">
+          <svg viewBox="0 0 24 24"><path d="M13 2.05v2.02c3.95.49 7 3.85 7 7.93 0 3.21-1.81 6-4.72 7.28L13 17v5h5l-1.22-1.22C19.91 19.07 22 15.76 22 12c0-5.18-3.95-9.45-9-9.95zM11 2.05C5.95 2.55 2 6.82 2 12c0 3.76 2.09 7.07 5.22 8.78L6 22h5v-5l-2.28 2.28C6.81 18 5 15.21 5 12c0-4.08 3.05-7.44 7-7.93V2.05z"/></svg>
+        </div>
+        <h3>Our Approach</h3>
+        <h2>Professionalism. Vigilance. Reliability.</h2>
+        <p>Combining trained manpower, operational discipline, and proactive monitoring to ensure effective security management. We focus on preventive security, continuous vigilance, and client-focused service delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="values-section">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;">
+      <span class="section-label">Our Values</span>
+      <h2 class="section-title">Principles That Define VSS</h2>
+      <div class="divider" style="margin:16px auto;"></div>
+      <p class="section-subtitle" style="margin:0 auto;">Core principles that guide every operation and client interaction at VISHWADHARAM SECURITY SERVICES.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal delay-1">
+        <span class="value-num">01</span>
+        <h4>Vigilance</h4>
+        <p>Remaining alert and proactive in every situation, anticipating risks before they arise.</p>
+      </div>
+      <div class="value-card reveal delay-2">
+        <span class="value-num">02</span>
+        <h4>Integrity</h4>
+        <p>Operating with honesty, accountability, and professionalism in every assignment.</p>
+      </div>
+      <div class="value-card reveal delay-3">
+        <span class="value-num">03</span>
+        <h4>Discipline</h4>
+        <p>Maintaining high operational and behavioral standards across all client environments.</p>
+      </div>
+      <div class="value-card reveal delay-4">
+        <span class="value-num">04</span>
+        <h4>Responsibility</h4>
+        <p>Committed to protecting people, assets, and environments with care and professionalism.</p>
+      </div>
+      <div class="value-card reveal delay-5">
+        <span class="value-num">05</span>
+        <h4>Reliability</h4>
+        <p>Delivering dependable security support that clients can trust day and night.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-section section" style="background:var(--off-white);">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;">
+      <span class="section-label">Why Clients Trust VSS</span>
+      <h2 class="section-title">Your Trusted Security Partner</h2>
+      <div class="divider" style="margin:16px auto;"></div>
+      <p class="section-subtitle" style="margin:0 auto;">"Our eyes are watching" — A reflection of our commitment to constant vigilance and professional security services.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal delay-1">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+        <h3>Professionally Trained Personnel</h3>
+        <p>Guards equipped with the skills and discipline to handle any security situation with confidence and professionalism.</p>
+      </div>
+      <div class="why-card reveal delay-2">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div>
+        <h3>Industry-Focused Solutions</h3>
+        <p>Security solutions tailored to the unique operational and safety requirements of each industry we serve.</p>
+      </div>
+      <div class="why-card reveal delay-3">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+        <h3>Strong Operational Discipline</h3>
+        <p>High standards of conduct, accountability, and operational excellence maintained in every assignment.</p>
+      </div>
+      <div class="why-card reveal delay-4">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg></div>
+        <h3>Responsive &amp; Reliable Support</h3>
+        <p>24/7 responsive team ensuring continuous safety operations and quick resolution of security concerns.</p>
+      </div>
+      <div class="why-card reveal delay-5">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+        <h3>Client-Centric Approach</h3>
+        <p>Focusing on each client's unique security needs to deliver customized protection solutions that truly work.</p>
+      </div>
+      <div class="why-card reveal delay-6">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M4.5 6.375a4.125 4.125 0 118.25 0 4.125 4.125 0 01-8.25 0zM14.25 8.625a3.375 3.375 0 116.75 0 3.375 3.375 0 01-6.75 0zM1.5 19.125a7.125 7.125 0 0114.25 0v.003l-.001.119a.75.75 0 01-.363.63 13.067 13.067 0 01-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 01-.364-.63l-.001-.122zM17.25 19.128l-.001.144a2.25 2.25 0 01-.233.96 10.088 10.088 0 005.06-1.01.75.75 0 00.42-.643 4.875 4.875 0 00-6.957-4.611 8.586 8.586 0 011.71 5.157v.003z"/></svg></div>
+        <h3>Commitment to Safety</h3>
+        <p>Unwavering dedication to creating safe, secure environments where people and businesses can thrive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team-section section">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;">
+      <span class="section-label">Our Team</span>
+      <h2 class="section-title">Leadership &amp; Management</h2>
+      <div class="divider" style="margin:16px auto;"></div>
+      <p class="section-subtitle" style="margin:0 auto;">Meet the dedicated professionals behind VISHWADHARAM SECURITY SERVICES, committed to delivering excellence in every assignment.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal delay-1">
+        <div class="team-img">
+          <div class="team-avatar-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Managing Director</h4>
+          <div class="position">Founder &amp; Director</div>
+          <p>Visionary leader with extensive experience in security operations and business management.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-2">
+        <div class="team-img">
+          <div class="team-avatar-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Operations Head</h4>
+          <div class="position">Head of Operations</div>
+          <p>Oversees all security deployment operations and maintains service quality across all client sites.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-3">
+        <div class="team-img">
+          <div class="team-avatar-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Training Manager</h4>
+          <div class="position">Head of Training</div>
+          <p>Responsible for training and developing security personnel to meet professional standards of excellence.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-4">
+        <div class="team-img">
+          <div class="team-avatar-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Client Relations</h4>
+          <div class="position">Client Services Manager</div>
+          <p>Dedicated to maintaining strong client relationships and ensuring satisfaction with all security services.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container cta-content reveal">
+    <span class="section-label">Work With Us</span>
+    <h2 class="section-title">Looking for a Security Partner You Can Trust?</h2>
+    <p class="section-subtitle">Choose VISHWADHARAM SECURITY SERVICES for professional protection, dependable support, and complete peace of mind.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn-primary">Get in Touch</a>
+      <a href="tel:+919704961443" class="btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="custom-footer">
+  <div class="footer-container">
+    <div class="footer-grid-layout">
+      
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <svg class="logo-shield" viewBox="0 0 24 24" style="width: 36px; height: 40px; fill: #d4af37;"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          <div class="footer-logo-text">
+            <span class="brand-name">VISHWADHARAM</span>
+            <span class="brand-sub">SECURITY SERVICES (VSS)</span>
+          </div>
+        </a>
+        <p>Delivering reliable and professional security solutions for businesses, communities, industries, and public environments with vigilance, discipline, and responsibility.</p>
+        <div class="footer-social-links">
+          <a href="#" class="footer-social-icon social-insta" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2m-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 011.25 1.25A1.25 1.25 0 0117.25 8 1.25 1.25 0 0116 6.75a1.25 1.25 0 011.25-1.25M12 7a5 5 0 015 5 5 5 0 01-5 5 5 5 0 01-5-5 5 5 0 015-5m0 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 003-3 3 3 0 00-3-3z"/></svg>
+          </a>
+          <a href="#" class="footer-social-icon social-fb" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9V14.99h-2.54V12.06h2.54V9.82c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.93h-2.33v7.07c4.78-.75 8.44-4.9 8.44-9.9 0-5.53-4.5-10.02-10-10.02z"/></svg>
+          </a>
+          <a href="#" class="footer-social-icon social-x" aria-label="X">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://wa.me/919704961443" class="footer-social-icon social-wa" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="tel:+919704961443">Call Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <ul class="footer-links-list">
+          <li><a href="services.html">Corporate Security</a></li>
+          <li><a href="services.html">Residential Security</a></li>
+          <li><a href="services.html">Industrial Security</a></li>
+          <li><a href="services.html">Hospital Security</a></li>
+          <li><a href="services.html">Event Security</a></li>
+          <li><a href="services.html">Surveillance & Monitoring</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div class="footer-contact-info">
+            <h4>Head Office</h4>
+            <p>Flat No.105, Jyothi Enclave,<br>Kukatpally, Hyderabad - 500085</p>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div class="footer-contact-info">
+            <h4>Phone</h4>
+            <a href="tel:+919704961443">+91 97049 61443</a>
+            <a href="tel:+919533348160">+91 95333 48160</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div class="footer-contact-info">
+            <h4>Email</h4>
+            <a href="mailto:vishwadaram.ss@gmail.com">vishwadaram.ss@gmail.com</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> VISHWADHARAM SECURITY SERVICES (VSS). All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+</button>
+
+<!-- Floating Constant Inquire Now Button -->
+<a href="contact.html" class="floating-inquire-btn" aria-label="Inquire Now">
+  <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+  Inquire Now
+</a>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919704961443" class="floating-whatsapp-btn" aria-label="WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script type="module" src="js/script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
